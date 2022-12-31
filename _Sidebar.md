@@ -23,5 +23,11 @@
 [💡 12/10](https://github.com/eunoo-project/Project-BIND/wiki/2022-12-10) <br>
 [💡 12/11](https://github.com/eunoo-project/Project-BIND/wiki/2022-12-11)
 ### 🌖 3주차
+[💡 12/12](https://github.com/eunoo-project/Project-BIND/wiki/2022-12-12) <br>
+[💡 12/13](https://github.com/eunoo-project/Project-BIND/wiki/2022-12-13) <br>
+[💡 12/14](https://github.com/eunoo-project/Project-BIND/wiki/2022-12-14) <br>
+[💡 12/15](https://github.com/eunoo-project/Project-BIND/wiki/2022-12-15) <br>
+[💡 12/16](https://github.com/eunoo-project/Project-BIND/wiki/2022-12-16) <br>
+[💡 12/17 ~ 18](https://github.com/eunoo-project/Project-BIND/wiki/2022-12-17-~-18) 
 
 ### 🌕 4주차
