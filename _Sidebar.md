@@ -35,3 +35,9 @@
 [💡 12/21](https://github.com/eunoo-project/Project-BIND/wiki/2022-12-21) <br>
 [💡 12/22](https://github.com/eunoo-project/Project-BIND/wiki/2022-12-22) <br>
 [💡 12/23](https://github.com/eunoo-project/Project-BIND/wiki/2022-12-23)
+
+## 🗄️ 자료
+
+### [🎉결과](https://github.com/eunoo-project/Project-BIND/wiki/BIND_%EA%B2%B0%EA%B3%BC)
+### [📝회고](https://github.com/eunoo-project/Project-BIND/wiki/BIND_%ED%9A%8C%EA%B3%A0)
+### [🤙컨벤션](https://github.com/eunoo-project/Project-BIND/wiki/BIND_%EC%BB%A8%EB%B2%A4%EC%85%98)
