@@ -4,6 +4,7 @@
 
 #### [📝 회고](https://github.com/eunoo-project/Project-BIND/wiki/BIND_%ED%9A%8C%EA%B3%A0)
 #### [🎉 결과](https://github.com/eunoo-project/Project-BIND/wiki/BIND_%EA%B2%B0%EA%B3%BC)
+#### [🖼️ 디자인](https://github.com/eunoo-project/Project-BIND/wiki/BIND_%EB%94%94%EC%9E%90%EC%9D%B8)
 #### [🤙 컨벤션](https://github.com/eunoo-project/Project-BIND/wiki/BIND_%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 💻 개발일지
